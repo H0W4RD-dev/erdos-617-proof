@@ -1,0 +1,67 @@
+{
+  "source_type_hash": "sha256:b09f19335b263c526494b75db3aa54d45f08510855a534f9aa0b9e76d6c0aab5",
+  "task_id": "fc-v2-erdos617-erdos-617-321e66f647895cc6454329ce-formalized",
+  "task_commitment": "sha256:7efc0968ad846e491725e624bc0441297f1fb9d6821f5ca21a6c00a479ddcbad",
+  "environment": "Windows, pinned Lean, cached Mathlib and the eight transitive packages at the pinned revisions.",
+  "build": {
+    "stage": "build",
+    "lean_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+    "seconds": 7354.75,
+    "exit_code": 0,
+    "fingerprint": "sha256:d8ff4ece12dee8a12b9043c345f1555afc3f98ab36cb8e980da13db19a6b2ff0",
+    "sampled_peak_private_bytes": 18046976000,
+    "passed": true,
+    "root_digest": "1063a08575e1b8c873d79fcba145ce9b83908b2507fc6f579f579cd20218f3ea"
+  },
+  "check": {
+    "stage": "check",
+    "lean_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+    "seconds": 47.531,
+    "exit_code": 0,
+    "fingerprint": "sha256:d8ff4ece12dee8a12b9043c345f1555afc3f98ab36cb8e980da13db19a6b2ff0",
+    "sampled_peak_private_bytes": 9976868864,
+    "passed": true,
+    "checked": {
+      "Erdos617.erdos_617": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Erdos617.erdos_617.variants.r_eq_3": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Erdos617.erdos_617.variants.r_eq_4": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Erdos617.erdos_617.variants.r2": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Erdos617Boundary.threshold": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Erdos617Boundary.two_colors": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "audit": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "dependencies_including_target": 78186,
+      "target": "Erdos617.erdos_617",
+      "type_sha256": "sha256:b09f19335b263c526494b75db3aa54d45f08510855a534f9aa0b9e76d6c0aab5"
+    }
+  }
+}

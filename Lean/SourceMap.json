@@ -1,0 +1,145 @@
+{
+  "from_solution_sha256": "sha256:e3105b1de7bb0b05484471aaa0b6e3989dd417f37f332c26782dd2bbb5ef1ac6",
+  "files": [
+    {
+      "file": "Erdos617/Graph.lean",
+      "title": "The coloring reduction and the range through sixteen",
+      "first": 38,
+      "last": 9785,
+      "offset": -31
+    },
+    {
+      "file": "Erdos617/Weights.lean",
+      "title": "The minimal subgraph and its weighted version",
+      "first": 9786,
+      "last": 11516,
+      "offset": -9779
+    },
+    {
+      "file": "Erdos617/FixedPoint.lean",
+      "title": "Fixed points, saddle points and admissible choices",
+      "first": 11517,
+      "last": 16138,
+      "offset": -11510
+    },
+    {
+      "file": "Erdos617/Replacement.lean",
+      "title": "Ordered pairs and the independence bound",
+      "first": 16139,
+      "last": 19074,
+      "offset": -16132
+    },
+    {
+      "file": "Erdos617/Large.lean",
+      "title": "The range from 1,000 onward and further estimates",
+      "first": 19075,
+      "last": 22007,
+      "offset": -19068
+    },
+    {
+      "file": "Erdos617/Coefficients.lean",
+      "title": "Arithmetic proofs for polynomials on boxes",
+      "first": 22008,
+      "last": 22622,
+      "offset": -22001
+    },
+    {
+      "file": "Erdos617/From160.lean",
+      "title": "The range from 160 through 999",
+      "first": 22623,
+      "last": 26398,
+      "offset": -22616
+    },
+    {
+      "file": "Erdos617/From70.lean",
+      "title": "The range from 70 through 159",
+      "first": 26399,
+      "last": 37071,
+      "offset": -26392
+    },
+    {
+      "file": "Erdos617/From56.lean",
+      "title": "The range from 56 through 69",
+      "first": 37072,
+      "last": 50430,
+      "offset": -37065
+    },
+    {
+      "file": "Erdos617/From46.lean",
+      "title": "The range from 46 through 55",
+      "first": 50431,
+      "last": 54391,
+      "offset": -50424
+    },
+    {
+      "file": "Erdos617/From35.lean",
+      "title": "The range from 35 through 45",
+      "first": 54392,
+      "last": 80509,
+      "offset": -54385
+    },
+    {
+      "file": "Erdos617/From24.lean",
+      "title": "Induction for the range from 24 through 34",
+      "first": 80510,
+      "last": 110451,
+      "offset": -80503
+    },
+    {
+      "file": "Erdos617/Comparison.lean",
+      "title": "Signed coefficients and the final interval of a box",
+      "first": 110452,
+      "last": 128846,
+      "offset": -110445
+    },
+    {
+      "file": "Erdos617/FirstTables.lean",
+      "title": "The first set of certificates for 24 through 34",
+      "first": 128847,
+      "last": 144744,
+      "offset": -128840
+    },
+    {
+      "file": "Erdos617/SecondTables.lean",
+      "title": "The second set of certificates and conclusion for 24 through 34",
+      "first": 144745,
+      "last": 156942,
+      "offset": -144738
+    },
+    {
+      "file": "Erdos617/From17.lean",
+      "title": "Discrete reductions for the remaining seven values",
+      "first": 156943,
+      "last": 167095,
+      "offset": -156936
+    },
+    {
+      "file": "Erdos617/SmallWeights.lean",
+      "title": "The weighted argument for 17 through 23",
+      "first": 167096,
+      "last": 179119,
+      "offset": -167089
+    },
+    {
+      "file": "Erdos617/LastTables.lean",
+      "title": "Integer inequalities and the first parameter boxes",
+      "first": 179120,
+      "last": 188204,
+      "offset": -179113
+    },
+    {
+      "file": "Erdos617/LastReduction.lean",
+      "title": "How the inequalities imply the result for 17 through 23",
+      "first": 188205,
+      "last": 189357,
+      "offset": -188198
+    },
+    {
+      "file": "Erdos617/Certificates.lean",
+      "title": "The last parameter boxes and the 54 proofs",
+      "first": 189358,
+      "last": 196639,
+      "offset": -189351
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+name = "erdos617proof"
+version = "1.0.0"
+defaultTargets = ["Erdos617"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0-rc2"
+
+[[lean_lib]]
+name = "Erdos617"
+[lean_lib.leanOptions]
+Elab.async = false
